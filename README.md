@@ -34,6 +34,8 @@ Jan: https://github.com/janhq/jan
 
 Open Interpreter: https://github.com/OpenInterpreter/open-interpreter
 
+OpenMagic: https://github.com/Kalmuraee/OpenMagic
+
 OpenWebUI: https://github.com/open-webui
 
 Ollama: https://github.com/ollama/ollama
